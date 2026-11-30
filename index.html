@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Quiz Earn Instant Money</title>
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+--bg:#e9ecf7;--card:#f9f9fd;--text:#1b1d3a;--muted:#6f7494;--pri:#5470dc;--pri2:#7e5bd0;--line:#e1e4f2;--tint:#e6eafb;--ok:#16a34a;--bad:#dc2626;--shadow:0 4px 14px rgba(40,50,120,.07);--org:linear-gradient(135deg,#f59e0b,#f97316)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f111c;--card:#191c2e;--text:#eef0ff;--muted:#9aa0c0;--pri:#7f98ff;--line:#2a2e48;--tint:#252a4a;--shadow:none}}
+:root[data-theme="dark"]{--bg:#0f111c;--card:#191c2e;--text:#eef0ff;--muted:#9aa0c0;--pri:#7f98ff;--line:#2a2e48;--tint:#252a4a;--shadow:none}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:Poppins,Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;min-height:100vh;-webkit-font-smoothing:antialiased}
+.wrap{max-width:480px;margin:0 auto;padding:14px 16px 100px}
+h1{font-size:26px;line-height:1.15;margin:0}h2{font-size:17px;margin:20px 0 10px;display:flex;justify-content:space-between;align-items:center}
+h2 a{font-size:13px;color:var(--pri);font-weight:600}
+.muted{color:var(--muted);font-size:13px}
+.card{background:var(--card);border-radius:20px;padding:16px;margin-bottom:12px;box-shadow:var(--shadow)}
+button{width:100%;padding:14px;margin-bottom:10px;border-radius:14px;border:1px solid var(--line);background:var(--card);color:var(--text);font-size:16px;font-weight:600;cursor:pointer;font-family:inherit}
+button.p{background:linear-gradient(135deg,var(--pri),var(--pri2));color:#fff;border:0}
+button.bad{color:var(--bad)}button:disabled{opacity:.5}
+input,textarea,select{width:100%;padding:14px;border-radius:14px;border:1px solid var(--line);background:var(--bg);color:var(--text);font-size:16px;margin-bottom:12px;outline:none;font-family:inherit}
+label{display:block;font-size:13px;font-weight:600;color:var(--muted);margin:0 0 6px}
+.bar{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+.av{width:46px;height:46px;border-radius:50%;background:linear-gradient(135deg,var(--pri),var(--pri2));color:#fff;display:grid;place-items:center;font-weight:700;font-size:20px;flex:none}
+.bar b{font-size:22px;flex:1}
+.gift{width:64px;height:46px;border-radius:16px;background:var(--org);border:0;margin:0;font-size:22px;padding:0}
+.coin{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:#f5a623;color:#fff;font-size:12px;vertical-align:middle}
+.coinbar{display:flex;align-items:center;gap:14px;background:var(--tint);border-radius:22px;padding:16px}
+.coinbar .coin{width:56px;height:56px;font-size:26px;background:#f5a623}
+.coinbar b{font-size:34px;display:block;line-height:1}
+.pill{margin:0 0 0 auto;width:auto;padding:12px 16px;border-radius:24px;font-size:14px;background:var(--card);border:0}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.mini{background:var(--card);border-radius:20px;padding:14px;margin:0;text-align:left;box-shadow:var(--shadow);width:100%}
+.mini .ic{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;font-size:20px;margin-bottom:8px;background:linear-gradient(135deg,#a855f7,#7e5bd0)}
+.mini.o .ic{background:var(--org)}
+.mini b{font-size:16px;display:block}
+.item{display:flex;align-items:center;gap:14px;background:var(--card);border-radius:20px;padding:14px;margin-bottom:10px;box-shadow:var(--shadow);cursor:pointer}
+.item .ic{width:50px;height:50px;border-radius:15px;background:var(--tint);display:grid;place-items:center;font-size:24px;flex:none}
+.item .tx{flex:1;min-width:0}.item b{display:block;font-size:16px}.item small{color:var(--muted);font-size:13px}
+.chip{background:var(--tint);color:var(--pri);font-weight:700;font-size:14px;padding:7px 12px;border-radius:20px;white-space:nowrap}
+.chip.dn{background:#dcfce7;color:var(--ok)}
+.item.off{opacity:.55}
+.ban{border-radius:22px;padding:16px;background:var(--org);color:#fff;display:flex;align-items:center;gap:14px;margin-bottom:12px;cursor:pointer}
+.ban .ic{width:56px;height:56px;border-radius:16px;background:rgba(255,255,255,.25);display:grid;place-items:center;font-size:28px;flex:none}
+.ban b{font-size:19px;display:block}.ban span{font-size:13px;opacity:.92}
+.wcard{background:linear-gradient(135deg,#4a63d8,#8a5cd0);color:#fff;border-radius:24px;padding:20px;display:flex;align-items:center;gap:16px;margin-bottom:12px}
+.wcard .coin{width:56px;height:56px;font-size:26px}
+.wcard span{font-size:14px;opacity:.9}.wcard b{display:block;font-size:38px;line-height:1.1}
+.meth{background:var(--card);border-radius:22px;padding:16px 10px;text-align:center;margin:0;box-shadow:var(--shadow);font-size:16px;line-height:1.35}
+.meth .ic{width:62px;height:62px;border-radius:18px;background:var(--tint);display:grid;place-items:center;font-size:30px;margin:0 auto 10px}
+.meth small{display:block;color:var(--muted);font-weight:500;font-size:13px}
+.seg{display:flex;background:var(--tint);border-radius:22px;padding:5px;margin-bottom:12px}
+.seg button{margin:0;border:0;background:none;padding:12px;border-radius:18px;color:var(--muted)}
+.seg button.on{background:var(--pri);color:#fff}
+.timer{display:flex;align-items:center;gap:14px;background:var(--tint);border-radius:20px;padding:14px;margin-bottom:12px}
+.timer .ic{width:54px;height:54px;border-radius:15px;background:var(--pri);display:grid;place-items:center;font-size:24px;color:#fff}
+.timer b{font-size:22px;color:var(--pri);display:block}
+.prz{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.prz div{border-radius:16px;padding:12px 6px;text-align:center;font-size:13px}
+.prz b{display:block;font-size:18px;color:var(--pri)}
+.prz .g{background:#f6e7c1;color:#555}.prz .s{background:#e2e4ea;color:#555}.prz .b{background:#f4d9cb;color:#555}
+.lbrow{display:flex;align-items:center;gap:12px;background:var(--card);border-radius:18px;padding:14px;box-shadow:var(--shadow)}
+.lbrow .rk{font-weight:700;width:26px;text-align:center}.lbrow .tx{flex:1}.lbrow b{font-size:16px}
+.hist{display:flex;justify-content:space-between;gap:10px;padding:10px 0;border-bottom:1px solid var(--line);font-size:14px}
+.hist:last-child{border:0}
+.row2{display:flex;align-items:center;gap:14px;padding:16px 4px;border-bottom:1px solid var(--line);cursor:pointer}
+.row2:last-child{border:0}.row2 .ic{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:var(--tint);font-size:19px}
+.row2 b{flex:1;font-size:16px}.row2 span{color:var(--muted)}
+.q{font-size:20px;font-weight:700;margin:10px 0 14px}
+.big{font-size:56px;text-align:center;margin:10px 0}
+.scratch{background:var(--tint);border-radius:16px;padding:44px 10px;text-align:center;font-size:28px;font-weight:700}
+nav{position:fixed;left:0;right:0;bottom:0;background:var(--card);display:flex;padding:6px 4px;padding-bottom:calc(6px + env(safe-area-inset-bottom,0px));z-index:5;box-shadow:0 -2px 12px rgba(0,0,0,.06)}
+nav button{margin:0;border:0;background:none;font-size:12px;padding:4px 0;color:var(--muted);font-weight:500;flex:1}
+nav button svg{width:24px;height:24px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+nav button .pl{display:grid;place-items:center;width:56px;height:36px;border-radius:18px;margin:0 auto 3px}
+nav button.on{color:var(--pri);font-weight:700}nav button.on .pl{background:var(--tint)}
+.ov{position:fixed;inset:0;background:rgba(10,10,30,.78);display:none;align-items:center;justify-content:center;flex-direction:column;color:#fff;z-index:20;text-align:center;padding:20px}
+.ov .box{background:var(--card);color:var(--text);border-radius:24px;padding:20px;width:100%;max-width:440px;max-height:90vh;overflow:auto;text-align:left}
+.ov h3{margin:0 0 12px;font-size:19px}
+#toast{position:fixed;top:calc(env(safe-area-inset-top,0px) + 10px);left:50%;transform:translateX(-50%);background:#14142b;color:#fff;padding:11px 18px;border-radius:24px;z-index:30;display:none;max-width:90%;font-size:14px;font-weight:600}
+.tab{display:none}.tab.on{display:block}
+.back{background:none;border:0;width:auto;margin:0 8px 0 0;padding:6px;font-size:22px;color:var(--text)}
+.lhead{background:linear-gradient(135deg,#4a63d8,#8a5cd0);color:#fff;border-radius:26px;padding:34px 22px 70px;text-align:center;margin-top:8px}
+.logo{width:68px;height:68px;border-radius:20px;background:rgba(255,255,255,.2);display:grid;place-items:center;font-size:34px;margin:0 auto 14px}
+.lhead p{margin:10px 0 0;opacity:.9;font-size:14px}
+.lcard{background:var(--card);border-radius:22px;padding:20px;margin:-48px 6px 14px;box-shadow:0 10px 30px rgba(40,30,120,.18)}
+.feat{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
+.feat span{background:var(--tint);color:var(--pri);font-size:12px;font-weight:600;padding:7px 12px;border-radius:20px}
+</style>
+</head>
+<body>
+<div id="toast"></div>
+<div id="modal" class="ov"></div>
+<div id="ad" class="ov"><div>Watch the ad to claim your coins</div><div class="muted" style="color:#cbd0f0;margin:6px 0">(demo ad)</div><b id="cd" style="font-size:60px">5</b></div>
+
+<div id="login" class="wrap">
+ <div class="lhead"><div class="logo">💸</div><h1>Quiz Earn<br>Instant Money</h1><p>Play quizzes, finish daily tasks and collect coins.</p></div>
+ <div class="lcard">
+  <label for="ln">Full name</label><input id="ln" placeholder="Enter your name" autocomplete="name">
+  <label for="le">Email or mobile number</label><input id="le" placeholder="you@example.com or 10-digit number" autocomplete="username">
+  <button class="p" onclick="doLogin()">Continue</button>
+  <div class="muted" style="text-align:center">Demo version: your account is saved only on this phone.</div>
+ </div>
+ <div class="feat"><span>🧠 Daily quizzes</span><span>🎡 Spin &amp; win</span><span>🏆 Leaderboard</span></div>
+</div>
+
+<div id="app" class="wrap" style="display:none">
+ <div class="bar"><div class="av" id="av">?</div><b id="hi">Hi!</b><button class="gift" onclick="runTask(TASKS[0])" aria-label="Daily check-in">🎁</button></div>
+
+ <div class="tab on" id="t-home">
+  <div class="coinbar"><span class="coin">★</span><div><b id="hc">0</b><span class="muted">Coins</span></div><button class="pill" onclick="go('wallet')">👛 Go to Wallet</button></div>
+  <div class="two" style="margin-top:12px">
+   <button class="mini" onclick="go('community')"><div class="ic">🎁</div><b>Refer &amp; Earn</b><span class="muted">Invite friends</span></button>
+   <button class="mini o" onclick="runTask(TASKS[4])"><div class="ic">⭐</div><b>Daily Win</b><span class="muted">Spin &amp; win</span></button>
+  </div>
+  <h2>Featured Tasks 🔥 <a href="#tasks" onclick="go('tasks');return false">View all ›</a></h2>
+  <div id="feat"></div>
+  <div class="ban" onclick="go('top')"><div class="ic">🏆</div><div><b>Weekly Leaderboard ✨</b><span>Compete for weekly bonus coins</span></div></div>
+ </div>
+
+ <div class="tab" id="t-tasks"><h2 style="margin-top:6px">Tasks</h2><div class="muted" style="margin-bottom:10px">Daily limits reset every midnight.</div><div id="alltasks"></div></div>
+
+ <div class="tab" id="t-community">
+  <h2 style="margin-top:6px">Events</h2>
+  <div class="ban" onclick="copyCode()"><div class="ic">🎁</div><div><b>Refer &amp; Earn</b><span>Your code: <u id="rc"></u> (tap to copy)</span></div></div>
+  <div class="muted" style="margin:-4px 4px 12px">Referral rewards switch on when the app goes live with a backend.</div>
+  <div class="ban" onclick="go('top')"><div class="ic">🏆</div><div><b>Weekly Leaderboard ✨</b><span>See top earners this week</span></div></div>
+ </div>
+
+ <div class="tab" id="t-top">
+  <div style="display:flex;align-items:center;margin-bottom:12px"><button class="back" onclick="go('community')">←</button><div><b style="font-size:20px">🏆 Top Earners</b><div class="muted">Compete for daily &amp; weekly bonus coins</div></div></div>
+  <div class="seg"><button id="sd" onclick="setPeriod('d')">Daily</button><button id="sw" class="on" onclick="setPeriod('w')">Weekly</button></div>
+  <div class="timer"><div class="ic">⏱</div><div style="flex:1"><span class="muted" id="endl">Week ends in</span><b id="endt">—</b></div><div style="text-align:right"><span class="muted">Total prizes</span><b id="tot" style="font-size:20px">—</b></div></div>
+  <div class="card"><b>🎁 Top Prizes</b><div class="prz" style="margin-top:10px">
+   <div class="g">👑<br>1st<b id="p1"></b></div><div class="s">🥈<br>2nd<b id="p2"></b></div><div class="b">🥉<br>3rd<b id="p3"></b></div></div></div>
+  <div id="lb"></div>
+  <div class="muted" style="margin-top:10px">Only you are listed for now. Other players will appear once the app goes live with a backend.</div>
+ </div>
+
+ <div class="tab" id="t-wallet">
+  <div style="margin:4px 0 14px"><b style="font-size:24px">Your Balance</b><div class="muted">Manage your earnings</div></div>
+  <div class="wcard"><span class="coin">★</span><div><span>Your Coins</span><b id="wc">0</b></div></div>
+  <div class="item" onclick="wdHistory()"><div class="ic">🕘</div><div class="tx"><b>Withdrawal History</b><small>View all your past withdrawals</small></div><span class="muted">→</span></div>
+  <div class="card"><b style="font-size:20px">Withdrawal Method</b><div class="muted" style="margin-bottom:12px">Select your preferred payment method</div><div class="two" id="meths"></div></div>
+ </div>
+
+ <div class="tab" id="t-profile">
+  <div class="bar" style="margin-top:6px"><div class="av" id="av2" style="width:64px;height:64px;font-size:28px">?</div><div style="flex:1;min-width:0"><b id="pn" style="font-size:22px"></b><div class="muted" id="pe" style="word-break:break-all"></div></div></div>
+  <div class="card" style="padding:4px 14px">
+   <div class="row2" onclick="policy()"><div class="ic">🛡️</div><b>Policy Center</b><span>›</span></div>
+   <div class="row2" onclick="earnHistory()"><div class="ic">🕘</div><b>View Earnings History</b><span>›</span></div>
+   <div class="row2" onclick="wdHistory()"><div class="ic">🏆</div><b>Withdrawal History</b><span>›</span></div>
+   <div class="row2" style="cursor:default"><div class="ic">🌐</div><b>Country</b><span>IN</span></div>
+   <div style="padding:14px 4px"><label>Language</label><select><option>English</option></select></div>
+  </div>
+  <div class="card"><b style="font-size:18px">🐞 Report a Problem</b><div class="muted" style="margin-bottom:12px">Let us know if something isn’t working</div>
+   <input id="rs" placeholder="Subject (e.g., Can’t withdraw coins)"><textarea id="rd" rows="4" placeholder="Describe the issue in detail…"></textarea>
+   <button class="p" onclick="report()">Submit Report</button></div>
+  <button onclick="logout()">Logout</button><button class="bad" onclick="wipe()">Delete my data</button>
+ </div>
+</div>
+
+<nav id="nav" style="display:none">
+ <button class="on" data-t="home"><div class="pl"><svg viewBox="0 0 24 24"><path d="M3 11l9-8 9 8v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></div>Home</button>
+ <button data-t="tasks"><div class="pl"><svg viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6z"/><path d="M9 12h7M9 16h7"/></svg></div>Tasks</button>
+ <button data-t="community"><div class="pl"><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></div>Community</button>
+ <button data-t="wallet"><div class="pl"><svg viewBox="0 0 24 24"><path d="M3 7h16a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M3 7l3-3h11"/><circle cx="16.5" cy="13.5" r="1"/></svg></div>Wallet</button>
+ <button data-t="profile"><div class="pl"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></div>Profile</button>
+</nav>
+
+<script>
+const $=s=>document.querySelector(s);
+function h(t,p,...k){const e=document.createElement(t);if(p)for(const a in p){if(a==='on')e.onclick=p[a];else if(a==='cls')e.className=p[a];else e[a]=p[a]}k.flat().forEach(x=>e.append(x));return e}
+const mem={};
+function get(k,d){try{const v=localStorage.getItem(k);return v===null?d:v}catch(e){return mem[k]??d}}
+function set(k,v){try{localStorage.setItem(k,v)}catch(e){mem[k]=v}}
+function del(k){try{localStorage.removeItem(k)}catch(e){delete mem[k]}}
+const rnd=(a,b)=>Math.floor(Math.random()*(b-a+1))+a;
+const fmt=n=>Number(n).toLocaleString('en-IN');
+const today=()=>new Date().toLocaleDateString('en-CA');
+function weekStart(){const d=new Date(),k=(d.getDay()+6)%7;return new Date(d.getFullYear(),d.getMonth(),d.getDate()-k)}
+function toast(m){const t=$('#toast');t.textContent=m;t.style.display='block';clearTimeout(toast.i);toast.i=setTimeout(()=>t.style.display='none',2400)}
+
+const PRIZES={d:[1000,600,300],w:[5000,3000,1500]};
+const METHODS=[
+ {i:'🎁',n:'Google Play Code',amt:10,coins:1100,type:'email'},
+ {i:'🎁',n:'Google Play Code',amt:20,coins:1400,type:'email'},
+ {i:'🏦',n:'UPI Payment',amt:10,coins:2000,type:'upi'}];
+const QS=[["What is the capital of India?",["Mumbai","Delhi","Kolkata","Chennai"],1],["Which is the largest planet?",["Earth","Mars","Jupiter","Saturn"],2],["How many minutes in 1 hour?",["50","60","100","30"],1],["India’s national animal?",["Lion","Elephant","Tiger","Peacock"],2],["Chemical formula of water?",["CO2","H2O","O2","NaCl"],1],["Where is the Taj Mahal?",["Jaipur","Delhi","Agra","Lucknow"],2],["In which direction does the sun rise?",["West","North","South","East"],3],["How many days in a week?",["5","6","7","8"],2],["India’s national sport?",["Cricket","Hockey","Kabaddi","Football"],1],["Fastest running animal?",["Cheetah","Horse","Deer","Dog"],0]];
+
+let D=null,period='w';
+const key=id=>'qe:'+id.toLowerCase();
+function save(){set(key(D.id),JSON.stringify(D))}
+function startSession(id,name){
+ let d=null;try{d=JSON.parse(get(key(id),'null'))}catch(e){}
+ D=Object.assign({id,name,coins:0,earned:0,hist:[],wd:[],reports:[],cnt:{},day:'',streak:0,last:'',joined:today(),dayEarn:0,weekKey:'',weekEarn:0},d||{});
+ if(name)D.name=name;
+ set('qe:session',id);save();
+ $('#login').style.display='none';$('#app').style.display='block';$('#nav').style.display='flex';go('home');
+}
+function doLogin(){
+ const n=$('#ln').value.trim(),e=$('#le').value.trim();
+ if(!n){toast('Enter your name');return}
+ if(!(/^\S+@\S+\.\S+$/.test(e)||/^\d{10}$/.test(e))){toast('Enter a valid email or 10-digit mobile');return}
+ startSession(e,n);
+}
+function logout(){del('qe:session');D=null;$('#app').style.display='none';$('#nav').style.display='none';$('#login').style.display='block'}
+function wipe(){if(confirm('All data will be deleted. Sure?')){del(key(D.id));logout()}}
+
+function roll(){const t=today();if(D.day!==t){D.day=t;D.cnt={};D.dayEarn=0}const w=weekStart().toLocaleDateString('en-CA');if(D.weekKey!==w){D.weekKey=w;D.weekEarn=0}}
+function add(n,why){roll();D.coins+=n;D.earned+=n;D.dayEarn+=n;D.weekEarn+=n;D.hist.unshift({t:Date.now(),n,why});D.hist=D.hist.slice(0,50);save()}
+function finish(id,n,why){roll();D.cnt[id]=(D.cnt[id]||0)+1;save();
+ if(n>0&&id!=='ad'){render();fakeAd(()=>{add(n,why);render();toast('+'+n+' coins added')})}
+ else{if(n>0)add(n,why);render()}}
+
+// ---- Real AdMob (works inside the Android APK). Replace with your own Ad unit ID before publishing. ----
+const AD_REWARD_ID='ca-app-pub-3940256099942544/5224354917'; // Google TEST rewarded ad
+const NATIVE=!!(window.Capacitor&&Capacitor.isNativePlatform&&Capacitor.isNativePlatform());
+let adInit=false;
+async function nativeAd(cb){
+ const A=Capacitor.Plugins.AdMob,hs=[];let rewarded=false;
+ try{
+  if(!adInit){await A.initialize({initializeForTesting:true});adInit=true}
+  hs.push(await A.addListener('onRewardedVideoAdReward',()=>{rewarded=true}));
+  const dismissed=new Promise(res=>{A.addListener('onRewardedVideoAdDismissed',res).then(x=>hs.push(x))});
+  await A.prepareRewardVideoAd({adId:AD_REWARD_ID,isTesting:true});
+  await A.showRewardVideoAd();
+  await Promise.race([dismissed,new Promise(r=>setTimeout(r,90000))]);
+ }catch(e){}
+ hs.forEach(x=>{try{x.remove()}catch(e){}});
+ if(rewarded){cb();return}
+ if(confirm('Ad was not completed or could not load. Try again to get your coins?'))return nativeAd(cb);
+}
+function fakeAd(cb){if(NATIVE){nativeAd(cb);return}const o=$('#ad'),c=$('#cd');let t=5;$('#toast').style.display='none';o.style.display='flex';c.textContent=t;const i=setInterval(()=>{t--;c.textContent=t;if(t<=0){clearInterval(i);o.style.display='none';cb()}},1000)}
+let cleanup=null;
+function closeM(){if(cleanup)cleanup();cleanup=null;$('#modal').style.display='none'}
+function modal(title,body){const m=$('#modal');m.innerHTML='';m.append(h('div',{cls:'box'},h('h3',null,title),body,h('button',{on:closeM},'Close')));m.style.display='flex'}
+
+const TASKS=[
+ {id:'check',i:'📅',n:'Daily Check-in',r:'10+ coins',max:1,run:()=>{const y=new Date(Date.now()-864e5).toLocaleDateString('en-CA');D.streak=D.last===y?D.streak+1:1;D.last=today();const n=10+Math.min(D.streak,7)*2;finish('check',n,'Daily Check-in');toast('+'+n+' coins · Streak '+D.streak)}},
+ {id:'ad',i:'📺',n:'Watch Ad',r:'+15 coins',max:5,run:()=>fakeAd(()=>{finish('ad',15,'Ad reward');toast('+15 coins')})},
+ {id:'quiz',i:'🧠',n:'Quiz',r:'+5 per correct answer',max:3,run:tQuiz},
+ {id:'math',i:'➕',n:'Math Puzzle',r:'+8 coins',max:5,run:tMath},
+ {id:'spin',i:'🎡',n:'Spin Wheel',r:'1–20 coins',max:3,run:tSpin},
+ {id:'tap',i:'👆',n:'Tap Challenge',r:'+12 coins',max:2,run:tTap},
+ {id:'guess',i:'🔢',n:'Number Guess',r:'+10 coins',max:3,run:tGuess},
+ {id:'scratch',i:'🎟️',n:'Scratch Card',r:'1–10 coins',max:3,run:tScratch}
+];
+function tQuiz(){
+ const qs=[...QS].sort(()=>Math.random()-.5).slice(0,5);let i=0,s=0;const box=h('div');
+ const step=()=>{box.innerHTML='';
+  if(i>=5){closeM();finish('quiz',s*5,'Quiz');toast('Correct '+s+'/5 · +'+s*5+' coins');return}
+  box.append(h('div',{cls:'muted'},'Question '+(i+1)+'/5'),h('div',{cls:'q'},qs[i][0]));
+  qs[i][1].forEach((t,n)=>box.append(h('button',{on:()=>{if(n===qs[i][2])s++;i++;step()}},t)))};
+ step();modal('Quiz',box)}
+function tMath(){
+ const a=rnd(10,60),b=rnd(10,60);const inp=h('input',{type:'number',inputMode:'numeric',placeholder:'Answer'});
+ modal('Math Puzzle',h('div',null,h('div',{cls:'q'},a+' + '+b+' = ?'),inp,h('button',{cls:'p',on:()=>{closeM();if(+inp.value===a+b){finish('math',8,'Math Puzzle');toast('Correct! +8')}else{finish('math',0);toast('Wrong answer')}}},'Submit')))}
+function tSpin(){
+ const R=[1,2,5,10,15,20,2,5],cols=['#5470dc','#f59e0b','#7e5bd0','#16a34a','#ef4444','#0ea5e9','#f97316','#8b5cf6'];
+ let sv='';
+ R.forEach((v,i)=>{const a0=(i*45-90)*Math.PI/180,a1=((i+1)*45-90)*Math.PI/180,m=(i+.5)*45-90,mr=m*Math.PI/180;
+  const x0=100+95*Math.cos(a0),y0=100+95*Math.sin(a0),x1=100+95*Math.cos(a1),y1=100+95*Math.sin(a1),tx=100+66*Math.cos(mr),ty=100+66*Math.sin(mr);
+  sv+='<path d="M100 100 L'+x0+' '+y0+' A95 95 0 0 1 '+x1+' '+y1+' Z" fill="'+cols[i]+'" stroke="#fff" stroke-width="2"/><text x="'+tx+'" y="'+ty+'" fill="#fff" font-size="17" font-weight="700" text-anchor="middle" dominant-baseline="middle" transform="rotate('+(m+90)+' '+tx+' '+ty+')">'+v+'</text>'});
+ const wheel=h('div',{style:'width:260px;height:260px;margin:0 auto;transition:transform 4s cubic-bezier(.12,.7,.1,1)'});
+ wheel.innerHTML='<svg viewBox="0 0 200 200" width="260" height="260">'+sv+'<circle cx="100" cy="100" r="14" fill="#fff"/></svg>';
+ const wrap=h('div',{style:'position:relative;margin:14px 0 16px'},h('div',{style:'position:absolute;top:-14px;left:50%;transform:translateX(-50%);font-size:30px;z-index:2;line-height:1'},'🔻'),wheel);
+ const out=h('div',{cls:'q',style:'text-align:center'},'Tap Spin to win coins');
+ const b=h('button',{cls:'p',on:()=>{b.disabled=true;const i=rnd(0,7);wheel.style.transform='rotate('+(360*6-(i*45+22.5))+'deg)';
+  setTimeout(()=>{out.textContent='You won +'+R[i]+' coins!';finish('spin',R[i],'Spin Wheel')},4200)}},'Spin');
+ modal('Spin Wheel',h('div',null,wrap,out,b))}
+function tTap(){
+ let c=0,t=10,on=false,over=false,iv;
+ const info=h('div',{cls:'q'},'30 taps in 10 seconds');
+ const end=()=>{if(over)return;over=true;clearInterval(iv);btn.disabled=true;if(c>=30){finish('tap',12,'Tap Challenge');toast('+12 coins')}else{finish('tap',0);toast('Failed: '+c+'/30')}};
+ const btn=h('button',{cls:'p',on:()=>{if(over)return;if(!on){on=true;iv=setInterval(()=>{t--;info.textContent=c+'/30 · '+t+' sec';if(t<=0)end()},1000)}c++;info.textContent=c+'/30 · '+t+' sec';if(c>=30)end()}},'TAP!');
+ btn.style.padding='40px';cleanup=()=>clearInterval(iv);
+ modal('Tap Challenge',h('div',null,info,btn))}
+function tGuess(){
+ const n=rnd(1,10);let tries=3;const msg=h('div',{cls:'q'},'I picked a number from 1 to 10. 3 tries.');
+ const inp=h('input',{type:'number',inputMode:'numeric'});
+ modal('Number Guess',h('div',null,msg,inp,h('button',{cls:'p',on:()=>{const g=+inp.value;tries--;
+  if(g===n){closeM();finish('guess',10,'Number Guess');toast('Correct! +10')}
+  else if(tries<=0){closeM();finish('guess',0);toast('The number was '+n)}
+  else{msg.textContent=(g<n?'Go higher':'Go lower')+' · '+tries+' tries left';inp.value=''}}},'Check')))}
+function tScratch(){
+ const w=rnd(1,10);const c=h('div',{cls:'scratch',on:()=>{if(c.dataset.d)return;c.dataset.d=1;c.textContent='+'+w+' coins';finish('scratch',w,'Scratch Card')}},'👆 Tap here');
+ modal('Scratch Card',c)}
+function runTask(t){roll();if((D.cnt[t.id]||0)>=t.max){toast('Today’s limit reached, come back tomorrow');return}t.run()}
+
+function taskRow(t){const c=D.cnt[t.id]||0,d=c>=t.max;
+ return h('div',{cls:'item'+(d?' off':''),on:()=>runTask(t)},h('div',{cls:'ic'},t.i),h('div',{cls:'tx'},h('b',null,t.n),h('small',null,t.r)),h('span',{cls:'chip'+(d?' dn':'')},c+'/'+t.max))}
+
+function wdModal(m){
+ const ok=D.coins>=m.coins;
+ const inp=h('input',{placeholder:m.type==='upi'?'Your UPI ID (name@bank)':'Email to receive the code'});
+ const go2=h('button',{cls:'p',on:()=>{
+  const v=inp.value.trim();
+  if(m.type==='upi'&&!/^[\w.\-]{2,}@[A-Za-z]{2,}$/.test(v)){toast('Enter a valid UPI ID');return}
+  if(m.type==='email'&&!/^\S+@\S+\.\S+$/.test(v)){toast('Enter a valid email');return}
+  if(D.coins<m.coins){toast('Not enough coins');return}
+  D.coins-=m.coins;D.wd.unshift({n:m.n,amt:m.amt,coins:m.coins,to:v,t:Date.now(),st:'Pending'});save();closeM();render();toast('Request submitted. Pending review.')}},'Confirm Withdrawal');
+ go2.disabled=!ok;
+ modal(m.n+' ₹'+m.amt,h('div',null,
+  h('div',{cls:'hist'},h('span',null,'Coins needed'),h('b',null,fmt(m.coins))),
+  h('div',{cls:'hist'},h('span',null,'Your balance'),h('b',null,fmt(D.coins))),
+  ok?h('div'):h('div',{cls:'muted',style:'margin:10px 0'},'You need '+fmt(m.coins-D.coins)+' more coins.'),
+  h('div',{style:'height:10px'}),inp,go2,
+  h('div',{cls:'muted',style:'margin-bottom:10px'},'Requests are reviewed manually and may take a few days.')))}
+function wdHistory(){const b=h('div');
+ if(!D.wd.length)b.append(h('div',{cls:'muted'},'No withdrawals yet'));
+ D.wd.forEach(x=>b.append(h('div',{cls:'hist'},h('span',null,x.n+' ₹'+x.amt+' · '+fmt(x.coins)+' coins'),h('b',null,'⏳ '+x.st))));
+ modal('Withdrawal History',b)}
+function earnHistory(){const b=h('div');
+ if(!D.hist.length)b.append(h('div',{cls:'muted'},'No earnings yet'));
+ D.hist.slice(0,30).forEach(x=>b.append(h('div',{cls:'hist'},h('span',null,x.why),h('b',null,'+'+x.n))));
+ modal('Earnings History',b)}
+function policy(){modal('Policy Center',h('div',{cls:'muted',style:'line-height:1.6;margin-bottom:12px'},
+ '• Rewards are promotional. Earnings are not guaranteed.',h('br'),'• One account per person. Fake or duplicate accounts are banned.',h('br'),'• Cheating, bots and emulators lead to coin removal.',h('br'),'• Withdrawals are reviewed manually and may take a few days.',h('br'),'• Rewards can change or stop at any time.'))}
+function report(){const s=$('#rs').value.trim(),d=$('#rd').value.trim();if(!s||!d){toast('Add a subject and details');return}
+ D.reports.unshift({s,d,t:Date.now()});save();$('#rs').value='';$('#rd').value='';toast('Report saved')}
+function code(){let x=0;for(const c of D.id)x=(x*31+c.charCodeAt(0))>>>0;return 'QE'+x.toString(36).toUpperCase().slice(0,6)}
+function copyCode(){const c=code();try{navigator.clipboard.writeText(c).then(()=>toast('Code copied: '+c),()=>toast('Your code: '+c))}catch(e){toast('Your code: '+c)}}
+
+function setPeriod(p){period=p;$('#sd').classList.toggle('on',p==='d');$('#sw').classList.toggle('on',p==='w');render()}
+function timeLeft(){const n=new Date();let e;
+ if(period==='w'){const s=weekStart();e=new Date(s.getFullYear(),s.getMonth(),s.getDate()+7)}else e=new Date(n.getFullYear(),n.getMonth(),n.getDate()+1);
+ let m=Math.max(0,Math.floor((e-n)/60000));const d=Math.floor(m/1440);m-=d*1440;const hh=Math.floor(m/60);m-=hh*60;
+ return (period==='w'?d+'d ':'')+hh+'h '+m+'m'}
+
+function render(){
+ if(!D)return;roll();
+ const first=D.name.split(' ')[0];
+ $('#hi').textContent='Hi, '+first+'!';$('#av').textContent=$('#av2').textContent=D.name.charAt(0).toUpperCase();
+ $('#hc').textContent=fmt(D.coins);$('#wc').textContent=fmt(D.coins);
+ const f=$('#feat');f.innerHTML='';[TASKS[2],TASKS[1],TASKS[4]].forEach(t=>f.append(taskRow(t)));
+ const a=$('#alltasks');a.innerHTML='';TASKS.forEach(t=>a.append(taskRow(t)));
+ const mt=$('#meths');mt.innerHTML='';
+ METHODS.forEach(m=>mt.append(h('button',{cls:'meth',on:()=>wdModal(m)},h('div',{cls:'ic'},m.i),m.n,h('small',null,'₹'+m.amt+' · Min: '+fmt(m.coins)))));
+ $('#rc').textContent=code();
+ $('#pn').textContent=D.name;$('#pe').textContent=D.id;
+ const P=PRIZES[period];$('#p1').textContent=fmt(P[0]);$('#p2').textContent=fmt(P[1]);$('#p3').textContent=fmt(P[2]);
+ $('#tot').textContent=fmt(P[0]+P[1]+P[2]);$('#endl').textContent=period==='w'?'Week ends in':'Day ends in';$('#endt').textContent=timeLeft();
+ const lb=$('#lb');lb.innerHTML='';
+ lb.append(h('div',{cls:'lbrow'},h('span',{cls:'rk'},'1'),h('div',{cls:'av',style:'width:42px;height:42px;font-size:18px'},D.name.charAt(0).toUpperCase()),h('div',{cls:'tx'},h('b',null,D.name+' (You)'),h('div',{cls:'muted'},'Rank #1')),h('b',null,fmt(period==='w'?D.weekEarn:D.dayEarn))));
+}
+function go(t){
+ document.querySelectorAll('.tab').forEach(x=>x.classList.toggle('on',x.id==='t-'+t));
+ const nt=t==='top'?'community':t;
+ document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('on',b.dataset.t===nt));
+ render();window.scrollTo(0,0)}
+document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>go(b.dataset.t));
+setInterval(()=>{if(D)$('#endt').textContent=timeLeft()},30000);
+const s=get('qe:session','');if(s)startSession(s,'');
+</script>
+</body>
+</html>
