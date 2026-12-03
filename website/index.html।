@@ -49,3 +49,4 @@ footer{border-top:1px solid #ffffff18;padding:25px 0 35px;color:var(--muted);fon
 </main>
 <footer><p>© <span id="year"></span> Quiz Earn Instant Money. All rights reserved.</p><p><a href="https://roashreyansh-boop.github.io/quizearn-apk/privacy-policy.html">Privacy Policy</a></p><p>App features and availability may change. Please refer to the current in-app information.</p></footer>
 </div><script>document.getElementById('year').textContent=new Date().getFullYear();</script></body></html>
+<!-- Website update -->
